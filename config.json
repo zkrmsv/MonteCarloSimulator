@@ -1,0 +1,23 @@
+{
+    "pi": {
+        "iterations": 10000,
+        "confidence_level": 0.95
+    },
+    "coin": {
+        "iterations": 10000
+    },
+    "blackjack": {
+        "hands": 1000,
+        "strategy": "basic",
+        "starting_money": 100
+    },
+    "parallel": {
+        "workers": 4
+    },
+    "output": {
+        "save_plots": true,
+        "save_data": true,
+        "save_csv": true,
+        "verbose": true
+    }
+}
