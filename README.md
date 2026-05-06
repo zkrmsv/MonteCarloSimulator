@@ -139,6 +139,3 @@ All visualizations saved as PNG to `output/data/`:
 - yfinance
 - tqdm
 
-## License
-
-MIT
